@@ -1,0 +1,5 @@
+node_modules/
+out/
+.agent_tmp/
+*.log
+.DS_Store
